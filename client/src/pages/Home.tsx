@@ -269,7 +269,7 @@ export default function Home() {
           <div className="container estimate-layout">
             <div className="estimate-intro">
               <p className="eyebrow"><span /> 07 / LET’S TALK ABOUT IT</p>
-              <h2>Ready for a Reasonable<br /><em>Roofing Estimate?</em></h2>
+              <h2>Start with a Free,<br /><em>No-Pressure Estimate.</em></h2>
               <p>Explain your situation, and take the first step toward a free roofing estimate.</p>
               <a className="estimate-phone" href={business.phoneHref}><Phone size={18} /> {business.phone}</a>
               <p className="estimate-area">Serving {business.serviceArea}</p>
