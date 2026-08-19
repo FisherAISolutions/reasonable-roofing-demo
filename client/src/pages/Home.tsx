@@ -162,7 +162,7 @@ export default function Home() {
           <div className="container">
             <div className="section-intro section-intro-dark">
               <p className="eyebrow eyebrow-light"><span /> 02 / HOW WE CAN HELP</p>
-              <h2>Roofing Services<br />Built Around <em>Your Home.</em></h2>
+              <h2>Roofing Services -<br />Professional Roofing <em>For Every Situation.</em></h2>
               <p>From an urgent repair to an overdue replacement, start with a conversation about what your roof needs.</p>
             </div>
             <div className="service-grid">
@@ -208,7 +208,7 @@ export default function Home() {
             <div className="projects-topline">
               <div>
                 <p className="eyebrow"><span /> 04 / PROJECT GALLERY</p>
-                <h2>A Closer Look at<br />the <em>Work.</em></h2>
+                <h2>A Closer Look at<br />our <em>Work.</em></h2>
               </div>
               <p>Rooflines, material detail, careful work, and finished homes—shown here as a glimpse of the standard this website can communicate.</p>
             </div>
@@ -259,7 +259,7 @@ export default function Home() {
                 When you hire a local roofer, you want straightforward communication and a team that understands the roofing challenges Southwest Washington homeowners face. Reasonable Roofing serves homeowners throughout the Kelso and Longview area with roofing solutions focused on protecting their homes.
               </p>
               <a href="#estimate" className="button button-outline">
-                About Reasonable Roofing <ArrowDownRight size={17} aria-hidden="true" />
+                Get a Free Estimate <ArrowDownRight size={17} aria-hidden="true" />
               </a>
             </div>
           </div>
@@ -269,8 +269,8 @@ export default function Home() {
           <div className="container estimate-layout">
             <div className="estimate-intro">
               <p className="eyebrow"><span /> 07 / LET’S TALK ABOUT IT</p>
-              <h2>Ready for a Clear<br /><em>Roofing Estimate?</em></h2>
-              <p>Tell us what you are seeing, and take the first practical step toward a free roofing estimate.</p>
+              <h2>Ready for a Reasonable<br /><em>Roofing Estimate?</em></h2>
+              <p>Explain your situation, and take the first step toward a free roofing estimate.</p>
               <a className="estimate-phone" href={business.phoneHref}><Phone size={18} /> {business.phone}</a>
               <p className="estimate-area">Serving {business.serviceArea}</p>
             </div>
@@ -313,7 +313,7 @@ export default function Home() {
           <div className="container final-cta-inner">
             <div>
               <p className="eyebrow eyebrow-light"><span /> A CLEAR NEXT STEP</p>
-              <h2>Start With a Clear Look<br />at <em>Your Roof.</em></h2>
+              <h2>Start With a Free -<br />Reasonable  <em>  Estimate.</em></h2>
             </div>
             <div className="final-actions">
               <a href="#estimate" className="button button-copper">Get a Free Estimate <ArrowDownRight size={17} /></a>
