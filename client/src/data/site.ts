@@ -37,14 +37,14 @@ export const services = [
     name: "Roof Cleaning",
     description:
       "Professional exterior roof cleaning designed to improve appearance and help maintain your roof.",
-    image: "/images/moss-removal.jpg",
+    image: "/images/roof-cleaning.jpg",
   },
   {
     id: "04",
     name: "Moss Removal",
     description:
       "A clear local service for roofs navigating the moisture and moss of the Pacific Northwest.",
-    image: "/images/roof-cleaning.jpg",
+    image: "/images/moss-removal.jpg",
   },
 ];
 
