@@ -23,14 +23,14 @@ export const services = [
     name: "Roof Replacement",
     description:
       "A complete roofing solution when your existing roof has reached the end of its useful life.",
-    image: "/images/finished-residential-roof.webp",
+    image: "/images/roofing-crew.jpg",
   },
   {
     id: "02",
     name: "Roof Repair",
     description:
       "Thoughtful help for leaks, damaged shingles, flashing issues, storm damage, and other common concerns.",
-    image: "/images/roofing-crew.jpg",
+    image: "/images/roof-installation.webp",
   },
   {
     id: "03",
