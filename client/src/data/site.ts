@@ -75,37 +75,37 @@ export const projectImages = [
   {
     src: "/images/finished-residential-roof.webp",
     alt: "Finished Pacific Northwest residential shingle roof",
-    label: "Finished residential roof",
+    label: "Finished Residential Roof",
     className: "project-large",
   },
   {
     src: "/images/roofing-crew.jpg",
     alt: "Professional crew installing residential roofing",
-    label: "Roofing in progress",
+    label: "Roofing in Progress",
     className: "project-tall",
   },
   {
     src: "/images/roof-installation.webp",
     alt: "Professional installer placing architectural shingles on a residential roof",
-    label: "Roof installation",
+    label: "Roof Installation",
     className: "project-small",
   },
   {
     src: "/images/moss-removal.jpg",
     alt: "Professional moss removal work on a residential roof",
-    label: "Moss removal work",
+    label: "Professional Moss Removal",
     className: "project-small",
   },
   {
     src: "/images/residential-roofline.png",
     alt: "Finished residential roofline with dark gray shingles",
-    label: "Residential roofline",
+    label: "Residential Roof Replacement",
     className: "project-wide",
   },
   {
     src: "/images/roof-cleaning.jpg",
     alt: "Professional roof cleaning work on a residential roof",
-    label: "Roof cleaning work",
+    label: "Professional Roof Cleaning",
     className: "project-wide",
   },
 ];
