@@ -1,0 +1,9 @@
+# Final-Polish Validation Notes
+
+The live homepage was checked at the `#estimate` and `#reviews` anchors. Both targets render correctly beneath the sticky header. The estimate target contains the revised form and configured telephone link, while the review target contains only proposed review-card wording and neutral outlined stars—no customer names, ratings, quotes, certifications, warranties, or experience claims appear. The top private-demo disclosure and the footer disclaimer remain visible in the rendered page.
+
+The estimate form was submitted using non-personal test values. It displayed the requested on-page confirmation, “Demo request received. In the finished website, this would be delivered directly to Reasonable Roofing.” The interaction did not navigate away from the page or invoke an external delivery flow.
+
+The final build and TypeScript check passed. The client console showed only expected development connection and React DevTools informational entries, with no application errors. Visual checks at desktop, 375px, and 430px confirmed the preserved hero, stacked service cards, roofing-specific gallery, review-card treatment, accessible form layout, and fixed mobile Call / Get a Free Estimate controls without visible horizontal overflow.
+
+After the content refinement, the `#reviews` and `#estimate` targets were verified in the rendered site. The primary navigation exposes meaningful one-page anchors for Home, Roofing Services, Roof Cleaning, Projects, Reviews, About, and Contact. All primary Get a Free Estimate controls point to `#estimate`, while the submitted form control remains Request My Free Estimate. The visible phone actions render as `tel:3605605545` links. The supplied residential roofline photo is present in the gallery with a CONCEPT IMAGE label, and the generated roof mark is visibly identified as CONCEPT BRAND in both header and footer.
